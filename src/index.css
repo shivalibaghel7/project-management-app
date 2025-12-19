@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.main-body-style {
+  display: flex;
+  flex-direction: column;
+  width: 450px;
+  margin: 10px 600px 10px 600px
+}
+
+.button-container {
+  display: inline-block;
+  text-align: right;
+}
+
+button {
+  padding: 10px
+}
+
+aside {
+  margin-top: 50px;
+  margin-left: 50px;
+}
